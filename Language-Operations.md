@@ -55,7 +55,13 @@
 |   53	| ProveDlog(value: Value[SGroupElement.type])  	|   	|
 
 ???
+
 UnknownByteArray
+
 TaggedVariable
+
 SGroupElement
+
 Blockchain related objects (BoxLeafConstant, SAvlTree (AvlTreeData))
+
+Height
